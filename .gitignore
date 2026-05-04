@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Kubeflow Pipeline generated files (optional, but recommended if you generate them often)
+fraud_detection_pipeline.yaml
